@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Update="Ejercicio5.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Ejercicio4.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Ejercicio3.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Ejercicio2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+﻿<Window x:Class="Ejercicio8.Ejercicio5"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="450" Width="800">
+	<Grid>
+		<WrapPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+			<Button Content="Click Event"
+                    Click="Button_Click"/>
+			<Button Content="Mouse Enter"
+                    MouseEnter="Button_MouseEnter"/>
+			<Button Content="Left Click Event"
+                    MouseRightButtonDown="Button_MouseRightButtonDown"/>
+		</WrapPanel>
+	</Grid>
+</Window>
